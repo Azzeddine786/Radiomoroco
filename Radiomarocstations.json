@@ -303,23 +303,19 @@
     "facebookNativeId": "",
     "facebookBannerId": "",
     
-    "ironSourceEnabled": true,
-    "ironSourceAppKey": "27013285d",
-    "ironSourceInterstitialId": "interstitial",
-    "ironSourceBannerId": "banner",
-    "ironSourceRewardedId": "rewarded",
-    "ironSourceBannerPosition": "bottom",
-    "ironSourceBannerSize": "BANNER",
     
     "ironSourceAdmobBanner": "",
     "ironSourceAdmobInterstitial": "",
     "ironSourceAdmobNative": "",
     "ironSourceAdmobOpen": "",
     
-        "levelplay_enabled": true,
+    "levelplay_enabled": true,
     "ironsource_app_key": "27013285d",
-    "interstitial_ad_unit_id": "ddgeftynezj0o34d",
-    "native_ad_unit_id": "n15r5uabkbdcv3tj",
+    
+    // ✅ معرفات اختبارية رسمية من ironSource
+    "interstitial_ad_unit_id": "defaultInterstitial",
+    "native_ad_unit_id": "defaultNative",
+    
     "interstitial_click_count": 3,
     "native_interval": 4,
     
