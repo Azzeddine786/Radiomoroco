@@ -290,43 +290,11 @@
     }
   ],
   "ads": {
-    "admobEnabled": false,
-    "admobAppId": "",
-    "admobInterstitialId": "",
-    "admobNativeId": "",
-    "admobBannerId": "",
-    "admobOpenId": "",
-    
-    "facebookEnabled": false,
-    "facebookAppId": "",
-    "facebookInterstitialId": "",
-    "facebookNativeId": "",
-    "facebookBannerId": "",
-    
-    
-    "ironSourceAdmobBanner": "",
-    "ironSourceAdmobInterstitial": "",
-    "ironSourceAdmobNative": "",
-    "ironSourceAdmobOpen": "",
-    
     "levelplay_enabled": true,
     "ironsource_app_key": "27013285d",
-    
-    // ✅ معرفات اختبارية رسمية من ironSource
     "interstitial_ad_unit_id": "defaultInterstitial",
     "native_ad_unit_id": "defaultNative",
-    
     "interstitial_click_count": 3,
-    "native_interval": 4,
-    
-    "ironSourceFacebookBanner": "",
-    "ironSourceFacebookInterstitial": "",
-    "ironSourceFacebookNative": "",
-    
-    "interstitialClickCount": 3,
-    "nativeInterval": 6,
-    "openOnStart": true,
-    "nativeEnabled": true,
-    "nativeAdPlacementName": "DefaultNative"
+    "native_interval": 4
   }
 }
