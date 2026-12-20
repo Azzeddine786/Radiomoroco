@@ -1,69 +1,354 @@
 {
-"stations": [
-{"name": "Medi 1 Radio", "description": "أخبار وموسيقى من المغرب", "streamUrl": "https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Medi1radio.jpg"},
-{"name": "Medi 1 Andalouse", "description": "أجمل الأغاني الأندلسية والمغربية", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Andalouse", "logoUrl": "https://bridge.medi1.com/images/webradios/new/andalouse.jpg?123"},
-{"name": "Medi 1 Soufi", "description": "الإنشاد الصوفي والروحاني", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Soufi", "logoUrl": "https://bridge.medi1.com/images/webradios/new/soufi.jpg?123"},
-{"name": "Medi 1 Nayda", "description": "إيقاعات الشباب المغربي العصرية", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Nayda", "logoUrl": "https://bridge.medi1.com/images/webradios/new/nayda.jpg?123"},
-{"name": "Medi 1 Tarab", "description": "أجمل الطرب الأصيل", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Tarab", "logoUrl": "https://bridge.medi1.com/images/webradios/new/tarab.jpg?123"},
-{"name": "Medi 1 Classique", "description": "الموسيقى الكلاسيكية العالمية", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Classique", "logoUrl": "https://bridge.medi1.com/images/webradios/new/classique.jpg?123"},
-{"name": "Medi 1 Acoustic", "description": "أجواء أكوستيك هادئة", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Acoustic", "logoUrl": "https://bridge.medi1.com/images/webradios/new/acoustic.jpg?123"},
-{"name": "Medi 1 Latino", "description": "إيقاعات لاتينية مميزة", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Latino", "logoUrl": "https://bridge.medi1.com/images/webradios/new/latino.jpg?123"},
-{"name": "Medi 1 Lounge", "description": "موسيقى استرخاء وأجواء عصرية", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Lounge", "logoUrl": "https://bridge.medi1.com/images/webradios/new/lounge.jpg?123"},
-{"name": "Medi 1 Hits", "description": "أحدث الأغاني العالمية", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Hits", "logoUrl": "https://bridge.medi1.com/images/webradios/new/hits.jpg?123"},
-{"name": "Medi 1 Jazz", "description": "موسيقى الجاز العريقة", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Jazz", "logoUrl": "https://bridge.medi1.com/images/webradios/new/jazz.jpg?123"},
-{"name": "Medi 1 Française", "description": "أغاني فرنسية متنوعة", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Francaise", "logoUrl": "https://bridge.medi1.com/images/webradios/new/chanson%20fran%C3%A7aise.jpg?123"},
-{"name": "Medi 1 DJ", "description": "ميكسات وأجواء الدي جي", "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Dj", "logoUrl": "https://bridge.medi1.com/images/webradios/new/dj.jpg?123"},
-{"name": "Hit Radio", "description": "100% Hits - Maroc", "streamUrl": "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Hit%20Radio.png"},
-{"name": "Radio Mars", "description": "رياضة وموسيقى", "streamUrl": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Radio%20Mars.jpg"},
-{"name": "Med Radio", "description": "مجتمع وثقافة", "streamUrl": "https://medradio.ice.infomaniak.ch/medradio-128.mp3", "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/4/48/Med_Radio_logo.svg/1200px-Med_Radio_logo.svg.png"},
-{"name": "Chada FM", "description": "الفن والموسيقى", "streamUrl": "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/chunklist_w2053981091.m3u8", "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/3/3e/Chada_FM_logo.svg/1200px-Chada_FM_logo.svg.png"},
-{"name": "MFM Radio", "description": "أخبار ونقاش", "streamUrl": "https://a5.asurahosting.com:7980/radio.mp3", "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/0/05/MFM_Radio_logo.svg/1200px-MFM_Radio_logo.svg.png"},
-{"name": "Radio Aswat", "description": "مجتمع", "streamUrl": "https://aswat.ice.infomaniak.ch/aswat-high.mp3", "logoUrl": "https://www.radioaswat.com/images/logo.png"},
-{"name": "Atlantic Radio", "description": "اقتصاد وموسيقى", "streamUrl": "https://atlantic-sonic.nindohost.net:9300/stream/1/.mp3", "logoUrl": "https://www.atlanticradio.ma/images/logo.png"},
-{"name": "Medina FM", "description": "الموسيقى والأخبار", "streamUrl": "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3", "logoUrl": "https://www.medinafm.ma/images/logo.png"},
-{"name": "Cap Radio", "description": "إذاعة إقليمية", "streamUrl": "https://listen.radioking.com/radio/710810/stream/776360", "logoUrl": "https://www.capradio.ma/images/logo.png"},
-{"name": "Radio Quran", "description": "القرآن والدكر", "streamUrl": "http://s2.voscast.com:12312/;.mp3", "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/9/9a/Radio_Quran_logo.svg/1200px-Radio_Quran_logo.svg.png"},
-{"name": "URADIO", "description": "Urban Music", "streamUrl": "http://uradio-aac.ice.infomaniak.ch/uradio.aac", "logoUrl": "https://www.uradio.ma/images/logo.png"},
-{"name": "Radio 2M", "description": "أخبار ورياضة وموسيقى", "streamUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2021-4-26/401b5514-f59f-7e6c-e5b6-fd72f9a5ade0.mp3", "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDjwpx9_oGqBWAuNY5ZsX7RwiUf0Fdd7ifwMgrm3cDrv6qwdrdBh5XA7zz&s=10"},
-{"name": "Zine Bladi", "description": "إذاعة القرآن الكريم", "streamUrl": "https://asmaki.ma:8000/radio.mp3", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/zine%20bladi.png"},
-{"name": "Radio Yabiladi", "description": "مزيد من الموسيقى", "streamUrl": "http://media.yabiladi.com:8000/stream", "logoUrl": "https://www.yabiladi.com/images/logo.png"},
-{"name": "Radio Atbir", "description": "إذاعة عالمية/مغربية", "streamUrl": "https://radioatbir.radioca.st/stream", "logoUrl": "https://cdn.instant.audio/images/logos/radio-co-ma/atbir.png"},
-{"name": "Radio Plus", "description": "موسيقى وأخبار", "streamUrl": "https://radioplus.ice.infomaniak.ch/radioplus-high.mp3", "logoUrl": "https://www.radioplus.ma/images/logo.png"},
-{"name": "Skyrock Casablanca", "description": "Skyrock Casablanca", "streamUrl": "https://icecast.skyrock.net/s/casa_aac_128k?tvr_name=radiofr&tvr_section1=64aac", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/skyrockcasablanca.webp"},
-{"name": "Radio Sawa", "description": "أخبار وموسيقى عربية", "streamUrl": "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/Radio%20sawa.png"},
-{"name": "Rim Radio", "description": "إذاعة الأخبار", "streamUrl": "https://streaming.rimradio.ma/live.mp3", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/Radio-Rim-logo.png"},
-{"name": "Radio Tangermed", "description": "إذاعة طنجة المتوسط", "streamUrl": "https://radiotangermed-22.ice.infomaniak.ch/radiotangermed-22-128.mp3", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/radiotangermed.png"},
-{"name": "Radio Azawan", "description": "إذاعة أمازيغية", "streamUrl": "https://az-maroc.ice.infomaniak.ch/az-maroc-128.mp3", "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/radio_azawan_logo.jpeg"},
-{"name": "أضواء FM", "description": "البث الرسمي لإذاعة أضواء FM - برامج متنوعة وموسيقى", "streamUrl": "https://stream.zeno.fm/5bxh2nh0x1zuv", "logoUrl": "https://adwaafm.com/wp-content/uploads/2023/11/adwaalogo.png"},
-{"name": "أضواء FM 2", "description": "قناة إذاعية متنوعة من شبكة أضواء FM", "streamUrl": "https://stream.zeno.fm/vrrtqsh0x1zuv", "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/sax28w3r9x4a.png"},
-{"name": "أضواء FM 3", "description": "قناة إذاعية متنوعة من شبكة أضواء FM", "streamUrl": "https://stream.zeno.fm/x4451xh0x1zuv", "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmQOUVHszFsriAQC0zumT-wFJZuRlHZsTjhh1KYbKJELwfYr-JTObfbTs&s=10"},
-{"name": "أضواء FM 4", "description": "قناة إذاعية متنوعة من شبكة أضواء FM", "streamUrl": "http://stream.zeno.fm/8wrs2bh0x1zuv", "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/nwanbpafczez.png"},
-{"name": "أضواء FM 5", "description": "قناة إذاعية متنوعة من شبكة أضواء FM", "streamUrl": "http://stream.zeno.fm/ezxx195gq2zuv", "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM21lSWNXBYKLQckCr9khdOijwuo9iIkJFGucul-gIpg&s=10"},
-{"name": "أضواء FM 6", "description": "قناة إذاعية متنوعة من شبكة أضواء FM", "streamUrl": "https://stream.zeno.fm/tvxvud2kpm0uv", "logoUrl": "https://radio-maroc-live.com/storage/radios/23446/64451/conversions/EPJ8UXYZsa7Cx3fMWPId7ZvuBzWg16-metaYWR3YWFmbTYucG5n--lg.webp"},
-{"name": "HIT RADIO Burkina Faso", "description": "HIT RADIO - Burkina Faso", "streamUrl": "https://hr-burkina.ice.infomaniak.ch/hr-burkina-128.mp3", "logoUrl": "https://www.hitradio.ma/_next/static/media/new_burkinafaso-2.c813f412.png"},
-{"name": "HIT RADIO Centrafrique", "description": "HIT RADIO - Centrafrique", "streamUrl": "https://hr-rca.ice.infomaniak.ch/hr-rca-128.mp3", "logoUrl": "https://www.hitradio.ma/_next/static/media/img_centrafrique-2.c1117e39.png"},
-{"name": "HIT RADIO Congo", "description": "HIT RADIO - Congo", "streamUrl": "https://hr-congobrazza.ice.infomaniak.ch/hr-congobrazza-128.mp3", "logoUrl": "https://www.hitradio.ma/_next/static/media/congo.d79d6f80.png"},
-{"name": "HIT RADIO Côte d'Ivoire", "description": "HIT RADIO - Côte d'Ivoire", "streamUrl": "https://hrci.ice.infomaniak.ch/ci-abidjan-128.mp3", "logoUrl": "https://www.hitradio.ma/_next/static/media/image-cote-devoir-2.db70765b.png"},
-{"name": "HIT RADIO Gabon", "description": "HIT RADIO - Gabon", "streamUrl": "https://hr-gabon.ice.infomaniak.ch/hr-gabon-128.mp3", "logoUrl": "https://www.hitradio.ma/_next/static/media/img_gabon-2.257aa39e.png"},
-{"name": "HIT RADIO Niger", "description": "HIT RADIO - Niger", "streamUrl": "https://hr-niger.ice.infomaniak.ch/hr-niger-128.mp3", "logoUrl": "https://www.hitradio.ma/_next/static/media/img_niger-2.d9ef6a90.png"},
-{"name": "HIT RADIO Tchad", "description": "HIT RADIO - Tchad", "streamUrl": "https://hr-tchad.ice.infomaniak.ch/hr-tchad-128.mp3", "logoUrl": "https://www.hitradio.ma/_next/static/media/HIT_RADIO_TCHAD-2.d1a48990.png"},
-{"name": "HIT RADIO Togo", "description": "HIT RADIO - Togo", "streamUrl": "https://hrtogo.ice.infomaniak.ch/hr-togo-20.mp3", "logoUrl": "https://www.hitradio.ma/_next/static/media/new_togo-2.08a554c6.png"},
-{"name": "إذاعة الداخلة", "description": "الإذاعة الجهوية للداخلة - SNRT", "streamUrl": "https://cdn.live.easybroadcast.io/live/radio_dakhla/playlist.m3u8", "logoUrl": ""},
-{"name": "قناة إنتر", "description": "الإذاعة الوطنية - قناة إنتر - SNRT", "streamUrl": "https://radoxo.com/stream/eb/radio_inter.m3u8", "logoUrl": ""},
-{"name": "الإذاعة الوطنية", "description": "الإذاعة الوطنية - SNRT", "streamUrl": "https://radoxo.com/stream/eb/radio_nationale.m3u8", "logoUrl": ""},
-{"name": "إذاعة محمد السادس للقرآن الكريم", "description": "القرآن الكريم - SNRT", "streamUrl": "https://radoxo.com/stream/eb/radio_med_VI.m3u8", "logoUrl": ""},
-{"name": "الإذاعة الأمازيغية", "description": "الإذاعة الأمازيغية - SNRT", "streamUrl": "https://radoxo.com/stream/eb/radio_amazigh.m3u8", "logoUrl": ""},
-{"name": "إذاعة أكادير", "description": "الإذاعة الجهوية لأكادير - SNRT", "streamUrl": "https://radoxo.com/stream/eb/radio_agadir.m3u8", "logoUrl": ""},
-{"name": "إذاعة وجدة", "description": "الإذاعة الجهوية لوجدة - SNRT", "streamUrl": "https://radoxo.com/stream/eb/radio_oujda.m3u8", "logoUrl": ""},
-{"name": "إذاعة العيون", "description": "الإذاعة الجهوية للعيون - SNRT", "streamUrl": "https://radoxo.com/stream/eb/radio_laayoune.m3u8", "logoUrl": ""},
-{"name": "إذاعة تطوان", "description": "الإذاعة الجهوية لتطوان - SNRT", "streamUrl": "https://radoxo.com/stream/eb/radio_tetouan.m3u8", "logoUrl": ""}
-],
-"ads": {
-"levelplay_enabled": true,
-"ironsource_app_key": "27013285d",
-"interstitial_ad_unit_id": "ddgeftynezj0o34d",
-"native_ad_unit_id": "n15r5uabkbdcv3tj",
-"interstitial_click_count": 3,
-"native_interval": 8
-}
+  "stations": [
+    {
+      "name": "Medi 1 Radio",
+      "description": "أخبار وموسيقى من المغرب",
+      "streamUrl": "https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Medi1radio.jpg"
+    },
+    {
+      "name": "Medi 1 Andalouse",
+      "description": "أجمل الأغاني الأندلسية والمغربية",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Andalouse",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/andalouse.jpg?123"
+    },
+    {
+      "name": "Medi 1 Soufi",
+      "description": "الإنشاد الصوفي والروحاني",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Soufi",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/soufi.jpg?123"
+    },
+    {
+      "name": "Medi 1 Nayda",
+      "description": "إيقاعات الشباب المغربي العصرية",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Nayda",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/nayda.jpg?123"
+    },
+    {
+      "name": "Medi 1 Tarab",
+      "description": "أجمل الطرب الأصيل",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Tarab",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/tarab.jpg?123"
+    },
+    {
+      "name": "Medi 1 Classique",
+      "description": "الموسيقى الكلاسيكية العالمية",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Classique",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/classique.jpg?123"
+    },
+    {
+      "name": "Medi 1 Acoustic",
+      "description": "أجواء أكوستيك هادئة",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Acoustic",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/acoustic.jpg?123"
+    },
+    {
+      "name": "Medi 1 Latino",
+      "description": "إيقاعات لاتينية مميزة",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Latino",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/latino.jpg?123"
+    },
+    {
+      "name": "Medi 1 Lounge",
+      "description": "موسيقى استرخاء وأجواء عصرية",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Lounge",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/lounge.jpg?123"
+    },
+    {
+      "name": "Medi 1 Hits",
+      "description": "أحدث الأغاني العالمية",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Hits",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/hits.jpg?123"
+    },
+    {
+      "name": "Medi 1 Jazz",
+      "description": "موسيقى الجاز العريقة",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Jazz",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/jazz.jpg?123"
+    },
+    {
+      "name": "Medi 1 Française",
+      "description": "أغاني فرنسية متنوعة",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Francaise",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/chanson%20fran%C3%A7aise.jpg?123"
+    },
+    {
+      "name": "Medi 1 DJ",
+      "description": "ميكسات وأجواء الدي جي",
+      "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Dj",
+      "logoUrl": "https://bridge.medi1.com/images/webradios/new/dj.jpg?123"
+    },
+    {
+      "name": "Hit Radio",
+      "description": "100% Hits - Maroc",
+      "streamUrl": "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Hit%20Radio.png"
+    },
+    {
+      "name": "Radio Mars",
+      "description": "رياضة وموسيقى",
+      "streamUrl": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Radio%20Mars.jpg"
+    },
+    {
+      "name": "Med Radio",
+      "description": "مجتمع وثقافة",
+      "streamUrl": "https://medradio.ice.infomaniak.ch/medradio-128.mp3",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/4/48/Med_Radio_logo.svg/1200px-Med_Radio_logo.svg.png"
+    },
+    {
+      "name": "Chada FM",
+      "description": "الفن والموسيقى",
+      "streamUrl": "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/chunklist_w2053981091.m3u8",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/3/3e/Chada_FM_logo.svg/1200px-Chada_FM_logo.svg.png"
+    },
+    {
+      "name": "MFM Radio",
+      "description": "أخبار ونقاش",
+      "streamUrl": "https://a5.asurahosting.com:7980/radio.mp3",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/0/05/MFM_Radio_logo.svg/1200px-MFM_Radio_logo.svg.png"
+    },
+    {
+      "name": "Radio Aswat",
+      "description": "مجتمع",
+      "streamUrl": "https://aswat.ice.infomaniak.ch/aswat-high.mp3",
+      "logoUrl": "https://www.radioaswat.com/images/logo.png"
+    },
+    {
+      "name": "Atlantic Radio",
+      "description": "اقتصاد وموسيقى",
+      "streamUrl": "https://atlantic-sonic.nindohost.net:9300/stream/1/.mp3",
+      "logoUrl": "https://www.atlanticradio.ma/images/logo.png"
+    },
+    {
+      "name": "Medina FM",
+      "description": "الموسيقى والأخبار",
+      "streamUrl": "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3",
+      "logoUrl": "https://www.medinafm.ma/images/logo.png"
+    },
+    {
+      "name": "Cap Radio",
+      "description": "إذاعة إقليمية",
+      "streamUrl": "https://listen.radioking.com/radio/710810/stream/776360",
+      "logoUrl": "https://www.capradio.ma/images/logo.png"
+    },
+    {
+      "name": "Radio Quran",
+      "description": "القرآن والذكر",
+      "streamUrl": "http://s2.voscast.com:12312/;.mp3",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/9/9a/Radio_Quran_logo.svg/1200px-Radio_Quran_logo.svg.png"
+    },
+    {
+      "name": "URADIO",
+      "description": "Urban Music",
+      "streamUrl": "http://uradio-aac.ice.infomaniak.ch/uradio.aac",
+      "logoUrl": "https://www.uradio.ma/images/logo.png"
+    },
+    {
+      "name": "Radio 2M",
+      "description": "أخبار ورياضة وموسيقى",
+      "streamUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2021-4-26/401b5514-f59f-7e6c-e5b6-fd72f9a5ade0.mp3",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDjwpx9_oGqBWAuNY5ZsX7RwiUf0Fdd7ifwMgrm3cDrv6qwdrdBh5XA7zz&s=10"
+    },
+    {
+      "name": "Zine Bladi",
+      "description": "إذاعة القرآن الكريم",
+      "streamUrl": "https://asmaki.ma:8000/radio.mp3",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/zine%20bladi.png"
+    },
+    {
+      "name": "Radio Yabiladi",
+      "description": "مزيد من الموسيقى",
+      "streamUrl": "http://media.yabiladi.com:8000/stream",
+      "logoUrl": "https://www.yabiladi.com/images/logo.png"
+    },
+    {
+      "name": "Radio Atbir",
+      "description": "إذاعة عالمية/مغربية",
+      "streamUrl": "https://radioatbir.radioca.st/stream",
+      "logoUrl": "https://cdn.instant.audio/images/logos/radio-co-ma/atbir.png"
+    },
+    {
+      "name": "Radio Plus",
+      "description": "موسيقى وأخبار",
+      "streamUrl": "https://radioplus.ice.infomaniak.ch/radioplus-high.mp3",
+      "logoUrl": "https://www.radioplus.ma/images/logo.png"
+    },
+    {
+      "name": "Skyrock Casablanca",
+      "description": "Skyrock Casablanca",
+      "streamUrl": "https://icecast.skyrock.net/s/casa_aac_128k?tvr_name=radiofr&tvr_section1=64aac",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/skyrockcasablanca.webp"
+    },
+    {
+      "name": "Radio Sawa",
+      "description": "أخبار وموسيقى عربية",
+      "streamUrl": "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/Radio%20sawa.png"
+    },
+    {
+      "name": "Rim Radio",
+      "description": "إذاعة الأخبار",
+      "streamUrl": "https://streaming.rimradio.ma/live.mp3",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/Radio-Rim-logo.png"
+    },
+    {
+      "name": "Radio Tangermed",
+      "description": "إذاعة طنجة المتوسط",
+      "streamUrl": "https://radiotangermed-22.ice.infomaniak.ch/radiotangermed-22-128.mp3",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/radiotangermed.png"
+    },
+    {
+      "name": "Radio Azawan",
+      "description": "إذاعة أمازيغية",
+      "streamUrl": "https://az-maroc.ice.infomaniak.ch/az-maroc-128.mp3",
+      "logoUrl": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/radio_azawan_logo.jpeg"
+    },
+    {
+      "name": "أضواء FM",
+      "description": "البث الرسمي لإذاعة أضواء FM - برامج متنوعة وموسيقى",
+      "streamUrl": "https://stream.zeno.fm/5bxh2nh0x1zuv",
+      "logoUrl": "https://adwaafm.com/wp-content/uploads/2023/11/adwaalogo.png"
+    },
+    {
+      "name": "أضواء FM 2",
+      "description": "قناة إذاعية متنوعة من شبكة أضواء FM",
+      "streamUrl": "https://stream.zeno.fm/vrrtqsh0x1zuv",
+      "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/sax28w3r9x4a.png"
+    },
+    {
+      "name": "أضواء FM 3",
+      "description": "قناة إذاعية متنوعة من شبكة أضواء FM",
+      "streamUrl": "https://stream.zeno.fm/x4451xh0x1zuv",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmQOUVHszFsriAQC0zumT-wFJZuRlHZsTjhh1KYbKJELwfYr-JTObfbTs&s=10"
+    },
+    {
+      "name": "أضواء FM 4",
+      "description": "قناة إذاعية متنوعة من شبكة أضواء FM",
+      "streamUrl": "http://stream.zeno.fm/8wrs2bh0x1zuv",
+      "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/nwanbpafczez.png"
+    },
+    {
+      "name": "أضواء FM 5",
+      "description": "قناة إذاعية متنوعة من شبكة أضواء FM",
+      "streamUrl": "http://stream.zeno.fm/ezxx195gq2zuv",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM21lSWNXBYKLQckCr9khdOijwuo9iIkJFGucul-gIpg&s=10"
+    },
+    {
+      "name": "أضواء FM 6",
+      "description": "قناة إذاعية متنوعة من شبكة أضواء FM",
+      "streamUrl": "https://stream.zeno.fm/tvxvud2kpm0uv",
+      "logoUrl": "https://radio-maroc-live.com/storage/radios/23446/64451/conversions/EPJ8UXYZsa7Cx3fMWPId7ZvuBzWg16-metaYWR3YWFmbTYucG5n--lg.webp"
+    },
+    {
+      "name": "HIT RADIO Burkina Faso",
+      "description": "HIT RADIO - Burkina Faso",
+      "streamUrl": "https://hr-burkina.ice.infomaniak.ch/hr-burkina-128.mp3",
+      "logoUrl": "https://www.hitradio.ma/_next/static/media/new_burkinafaso-2.c813f412.png"
+    },
+    {
+      "name": "HIT RADIO Centrafrique",
+      "description": "HIT RADIO - Centrafrique",
+      "streamUrl": "https://hr-rca.ice.infomaniak.ch/hr-rca-128.mp3",
+      "logoUrl": "https://www.hitradio.ma/_next/static/media/img_centrafrique-2.c1117e39.png"
+    },
+    {
+      "name": "HIT RADIO Congo",
+      "description": "HIT RADIO - Congo",
+      "streamUrl": "https://hr-congobrazza.ice.infomaniak.ch/hr-congobrazza-128.mp3",
+      "logoUrl": "https://www.hitradio.ma/_next/static/media/congo.d79d6f80.png"
+    },
+    {
+      "name": "HIT RADIO Côte d'Ivoire",
+      "description": "HIT RADIO - Côte d'Ivoire",
+      "streamUrl": "https://hrci.ice.infomaniak.ch/ci-abidjan-128.mp3",
+      "logoUrl": "https://www.hitradio.ma/_next/static/media/image-cote-devoir-2.db70765b.png"
+    },
+    {
+      "name": "HIT RADIO Gabon",
+      "description": "HIT RADIO - Gabon",
+      "streamUrl": "https://hr-gabon.ice.infomaniak.ch/hr-gabon-128.mp3",
+      "logoUrl": "https://www.hitradio.ma/_next/static/media/img_gabon-2.257aa39e.png"
+    },
+    {
+      "name": "HIT RADIO Niger",
+      "description": "HIT RADIO - Niger",
+      "streamUrl": "https://hr-niger.ice.infomaniak.ch/hr-niger-128.mp3",
+      "logoUrl": "https://www.hitradio.ma/_next/static/media/img_niger-2.d9ef6a90.png"
+    },
+    {
+      "name": "HIT RADIO Tchad",
+      "description": "HIT RADIO - Tchad",
+      "streamUrl": "https://hr-tchad.ice.infomaniak.ch/hr-tchad-128.mp3",
+      "logoUrl": "https://www.hitradio.ma/_next/static/media/HIT_RADIO_TCHAD-2.d1a48990.png"
+    },
+    {
+      "name": "HIT RADIO Togo",
+      "description": "HIT RADIO - Togo",
+      "streamUrl": "https://hrtogo.ice.infomaniak.ch/hr-togo-20.mp3",
+      "logoUrl": "https://www.hitradio.ma/_next/static/media/new_togo-2.08a554c6.png"
+    },
+    {
+      "name": "Chaîne Inter",
+      "description": "إذاعة شين أنتير المغربية",
+      "streamUrl": "https://radoxo.com/stream/eb/radio_inter.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaine Inter.gif"
+    },
+    {
+      "name": "Radio Mohammed VI",
+      "description": "إذاعة محمد السادس للقرآن الكريم",
+      "streamUrl": "https://radoxo.com/stream/eb/radio_med_VI.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio Mohammed VI du Saint Coran.gif"
+    },
+    {
+      "name": "Radio Amazigh",
+      "description": "الإذاعة الأمازيغية المغربية",
+      "streamUrl": "https://radoxo.com/stream/eb/radio_amazigh.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Al Idaa Al Amazighia.gif"
+    },
+    {
+      "name": "Radio Agadir",
+      "description": "إذاعة أكادير الجهوية",
+      "streamUrl": "https://radoxo.com/stream/eb/radio_agadir.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio agadir.png"
+    },
+    {
+      "name": "Radio Oujda",
+      "description": "إذاعة وجدة الجهوية",
+      "streamUrl": "https://radoxo.com/stream/eb/radio_oujda.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio oujda.png"
+    },
+    {
+      "name": "Radio Laayoune",
+      "description": "إذاعة العيون الجهوية",
+      "streamUrl": "https://radoxo.com/stream/eb/radio_laayoune.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio agadir.png"
+    },
+    {
+      "name": "Radio Tétouan",
+      "description": "إذاعة تطوان الجهوية",
+      "streamUrl": "https://radoxo.com/stream/eb/radio_tetouan.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio tétouan.png"
+    },
+    {
+      "name": "Radio Dakhla",
+      "description": "إذاعة الداخلة الجهوية",
+      "streamUrl": "https://cdn.live.easybroadcast.io/live/radio_dakhla/playlist.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio dakhla.png"
+    },
+    {
+      "name": "Radio Nationale",
+      "description": "الإذاعة الوطنية المغربية",
+      "streamUrl": "https://radoxo.com/stream/eb/radio_nationale.m3u8",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Al Idaa Al Watania FM.png"
+    }
+  ],
+  "ads": {
+    "levelplay_enabled": true,
+    "ironsource_app_key": "27013285d",
+    "interstitial_ad_unit_id": "ddgeftynezj0o34d",
+    "native_ad_unit_id": "n15r5uabkbdcv3tj",
+    "interstitial_click_count": 3,
+    "native_interval": 8
+  }
 }
