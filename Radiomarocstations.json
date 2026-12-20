@@ -94,7 +94,7 @@
       "name": "Med Radio",
       "description": "مجتمع وثقافة",
       "streamUrl": "https://medradio.ice.infomaniak.ch/medradio-128.mp3",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/4/48/Med_Radio_logo.svg/1200px-Med_Radio_logo.svg.png"
+      "logoUrl": "https://cdn.radoxo.com/images/morocco/med-radio.webp?v=1793511066"
     },
     {
       "name": "Chada FM",
@@ -106,25 +106,25 @@
       "name": "MFM Radio",
       "description": "أخبار ونقاش",
       "streamUrl": "https://a5.asurahosting.com:7980/radio.mp3",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/0/05/MFM_Radio_logo.svg/1200px-MFM_Radio_logo.svg.png"
+      "logoUrl": "https://cdn.radoxo.com/images/morocco/mfm-radio.webp?v=1793507747"
     },
     {
       "name": "Radio Aswat",
       "description": "مجتمع",
       "streamUrl": "https://aswat.ice.infomaniak.ch/aswat-high.mp3",
-      "logoUrl": "https://www.radioaswat.com/images/logo.png"
+      "logoUrl": "https://cdn.radoxo.com/images/morocco/radio-aswat.webp?v=1793510878"
     },
     {
       "name": "Atlantic Radio",
       "description": "اقتصاد وموسيقى",
       "streamUrl": "https://atlantic-sonic.nindohost.net:9300/stream/1/.mp3",
-      "logoUrl": "https://www.atlanticradio.ma/images/logo.png"
+      "logoUrl": "https://cdn.radoxo.com/images/morocco/atlantic-radio.webp?v=1792965877"
     },
     {
       "name": "Medina FM",
       "description": "الموسيقى والأخبار",
       "streamUrl": "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3",
-      "logoUrl": "https://www.medinafm.ma/images/logo.png"
+      "logoUrl": "https://cdn.radoxo.com/images/morocco/radio-medina-fm.webp?v=1792966041"
     },
     {
       "name": "Cap Radio",
@@ -142,7 +142,7 @@
       "name": "URADIO",
       "description": "Urban Music",
       "streamUrl": "http://uradio-aac.ice.infomaniak.ch/uradio.aac",
-      "logoUrl": "https://www.uradio.ma/images/logo.png"
+      "logoUrl": "https://cdn.radoxo.com/images/morocco/u-radio.webp?v=1793507646"
     },
     {
       "name": "Radio 2M",
@@ -172,7 +172,7 @@
       "name": "Radio Plus",
       "description": "موسيقى وأخبار",
       "streamUrl": "https://radioplus.ice.infomaniak.ch/radioplus-high.mp3",
-      "logoUrl": "https://www.radioplus.ma/images/logo.png"
+      "logoUrl": "https://cdn.radoxo.com/images/morocco/radio-plus-casablanca.webp?v=1793976526"
     },
     {
       "name": "Skyrock Casablanca",
