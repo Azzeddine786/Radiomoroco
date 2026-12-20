@@ -100,7 +100,7 @@
       "name": "Chada FM",
       "description": "الفن والموسيقى",
       "streamUrl": "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/chunklist_w2053981091.m3u8",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/3/3e/Chada_FM_logo.svg/1200px-Chada_FM_logo.svg.png"
+      "logoUrl": "https://chada.ma/wp-content/themes/chada-theme-v1/assets/images/chada-fm-logo.png"
     },
     {
       "name": "MFM Radio",
@@ -130,13 +130,13 @@
       "name": "Cap Radio",
       "description": "إذاعة إقليمية",
       "streamUrl": "https://listen.radioking.com/radio/710810/stream/776360",
-      "logoUrl": "https://www.capradio.ma/images/logo.png"
+      "logoUrl": "https://capradiotv.com/wp-content/uploads/2025/09/LOGO-CAPRADIO-RADIO-TV-1024x583.png"
     },
     {
       "name": "Radio Quran",
       "description": "القرآن والذكر",
       "streamUrl": "http://s2.voscast.com:12312/;.mp3",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/fr/thumb/9/9a/Radio_Quran_logo.svg/1200px-Radio_Quran_logo.svg.png"
+      "logoUrl": "https://cdn.instant.audio/images/logos/radio-co-ma/coran.png"
     },
     {
       "name": "URADIO",
@@ -301,7 +301,7 @@
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio Mohammed VI du Saint Coran.gif"
     },
     {
-      "name": "Radio Amazighe",
+      "name": "Radio Amazigh",
       "description": "الإذاعة الأمازيغية المغربية",
       "streamUrl": "https://radoxo.com/stream/eb/radio_amazigh.m3u8",
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Al Idaa Al Amazighia.gif"
@@ -319,7 +319,7 @@
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio oujda.png"
     },
     {
-      "name": "Radio Laâyoune",
+      "name": "Radio Laayoune",
       "description": "إذاعة العيون الجهوية",
       "streamUrl": "https://radoxo.com/stream/eb/radio_laayoune.m3u8",
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio agadir.png"
