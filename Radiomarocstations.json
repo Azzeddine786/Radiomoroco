@@ -301,7 +301,7 @@
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio Mohammed VI du Saint Coran.gif"
     },
     {
-      "name": "Radio Amazigh",
+      "name": "Radio Amazighe",
       "description": "الإذاعة الأمازيغية المغربية",
       "streamUrl": "https://radoxo.com/stream/eb/radio_amazigh.m3u8",
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Al Idaa Al Amazighia.gif"
@@ -319,7 +319,7 @@
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio oujda.png"
     },
     {
-      "name": "Radio Laayoune",
+      "name": "Radio Laâyoune",
       "description": "إذاعة العيون الجهوية",
       "streamUrl": "https://radoxo.com/stream/eb/radio_laayoune.m3u8",
       "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio agadir.png"
